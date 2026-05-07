@@ -1,0 +1,30 @@
+{
+	"name": "website",
+	"version": "0.0.1",
+	"private": true,
+	"packageManager": "yarn@4.10.3",
+	"license": "MIT",
+	"scripts": {
+		"dev": "astro dev",
+		"build": "astro build",
+		"preview": "astro preview"
+	},
+	"devDependencies": {
+		"@astrojs/mdx": "^5.0.4",
+		"@astrojs/react": "^4.4.2",
+		"@astrojs/sitemap": "^3.6.0",
+		"@types/konami-code-js": "^0",
+		"@types/react": "^19.2.2",
+		"@types/react-dom": "^19.2.2",
+		"astro": "^6.2.2",
+		"postcss-nesting": "^13.0.2",
+		"rehype-external-links": "^3.0.0",
+		"rehype-preset-minify": "^7.0.1"
+	},
+	"dependencies": {
+		"konami-code-js": "^0.8.3",
+		"react": "^19.2.0",
+		"react-dom": "^19.2.0",
+		"shiki": "^3.15.0"
+	}
+}
